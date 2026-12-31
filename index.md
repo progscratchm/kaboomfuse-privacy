@@ -1,14 +1,15 @@
 # Privacy Policy for Kaboom Fuse
 
-**Last updated:** 27 December 2026
+**Last updated:** 31 December 2026
 
 ## The short version
 
-Your scores and settings stay on your device. Advertising is the one thing that doesn't: Kaboom Fuse shows ads through Google AdMob, which collects data to choose them. Buying Remove Ads stops that. The ad software isn't even started for a player who owns it.
+Your scores and settings stay on your device, unless you open the leaderboards, which Apple runs. Advertising is the other thing that doesn't: Kaboom Fuse shows ads through Google AdMob, which collects data to choose them. Buying Remove Ads stops that. The ad software isn't even started for a player who owns it.
 
 ## What the app stores on your device
 
-- Your best score, and your best on the latest Daily Kaboom
+- Your best score, and your best on the Daily Kaboom
+- Whether the daily reminder is on, and the hour you last finished a Daily Kaboom
 - How many runs you have finished
 - Your sound and vibration settings
 - Which purchases you own, and which blocks you are using
@@ -33,13 +34,25 @@ To choose ads, Google collects data from your device. Google describes it here: 
 
 Apple handles all purchases. We never see your payment details. The app asks Apple which purchases you own and keeps only that answer on the device.
 
+## Leaderboards
+
+The leaderboards are run by Apple's Game Center and are optional. Nothing is sent until you open them once. From then on, if you are signed in to Game Center, the game sends it your best score and your best Daily Kaboom, shown next to your Game Center nickname. You can leave them in your device's Settings, under Game Center.
+
+## Reminders
+
+If you turn on the daily reminder, your device shows it by itself. Nothing is sent to us or anyone else. Turn it off at any time in the game's Settings.
+
+## Sharing
+
+When you share a score or the game, your device's own share sheet opens and you choose where it goes. We don't receive it.
+
 ## Children
 
 The game suits all ages. We collect no personal information ourselves. There are no accounts, profiles or messages. The app isn't in Apple's Kids category, because it shows third-party ads.
 
 ## Network access
 
-The app contacts Google for ads and Apple for purchases, and nothing else.
+The app contacts Google for ads, and Apple for purchases, ratings and the leaderboards, and nothing else.
 
 ## Deleting your data
 
